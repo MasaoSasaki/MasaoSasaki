@@ -1,67 +1,77 @@
 # Hi there 👋
   
 - 🔭 I'm currently working on ...  
-Flutter, Laravel, Firebase  
+Claude Code, Laravel, AWS  
     
+## Articles
+
+- [Claude Codeを障害時だけIAM Identity CenterでAmazon Bedrockへフェイルオーバーする設計](https://qiita.com/MasaoSasaki/items/24802ca379272487fb32)
+- [Claude Codeを会議に参加させる](https://qiita.com/MasaoSasaki/items/056fdca93221d9a57b4a)
+
+## Open Source
+
+- [ccmemgraph](https://github.com/MasaoSasaki/ccmemgraph) - X-ray for Claude Code's auto memory: every project, what gets loaded, what's gone stale.
+
+## Generative AI
+
+- Claude Code / CodeRabbit / OpenAI Codex / ChatGPT / GitHub Copilot
+
 ## Languages
 
-- Dart / GAS / PHP / SQL / ShellScript / VBA / Ruby  
+- PHP / Python / JavaScript / SQL / TypeScript / ShellScript / Kotlin / Swift  
   
 ## Frameworks and Libraries
 
-- Flutter / Laravel / Vue / RoR / Next.js  
+- Laravel / Vue / PHPUnit / Playwright / Inertia.js / Next.js  
   
 ## Infrastructures
 
 ### Cloud
 
-- FireBase (Storage / RemoteConfig / Crashlytics / Messaging / Analytics)  
-- GCP (Text-to-Speech)  
-- AWS(EC2 / RDS / S3 / Certificate Manager / Route 53 / WorkMail)
+- AWS (Lambda / Bedrock / IAM / CloudWatch / S3 / Route 53 / ECS / RDS / EC2 / Certificate Manager)
+- GCP (BigQuery / Cloud Functions)  
+- Heroku  
 - Vercel  
+- Firebase (Analytics / Messaging)  
 
 ### OS
 
-- MacOS / Linux / Windows
+- macOS / Linux
 
 ### Development
 
-- Docker / Nginx / VirtualBox / Vagrant
+- Terraform / GitHub Actions / Docker / Nginx
 
 ### Database
 
-- MySQL / PostgresSQL
+- PostgreSQL
   
 ## Tools
 
 ### Editor
   
-- IntelliJ IDEA / Cursor / AndroidStudio / VSCode / Xcode
+- VSCode / Xcode
 
 ### Terminal
 
-- WindTerm / iTerm2 / TeraTerm
+- cmux
 
 ### Browsing
 
-- Arc
+- Chrome
 
 ### Communication
 
-- Gather / Meta / Tandem / Microsft Teams  
+- Slack  
 
 ### Project Management
 
-- GitHub Projects / BackLog / Redmine
-- Google Workspace (Google Meet / Google Chat)  
+- Asana / GitHub Projects
+- Google Workspace (Google Chat / Google Meet)  
 
 ### Other
 
-- Postman / MySQLworkbench / Sourcetree / DiagramsIO
-
-## Generative AI
-
-- GitHub Copilot / ChatGPT (GPT-4) / suno
+- Datadog / TablePlus
   
   
 <a href="https://github.com/anuraghazra/github-readme-stats">
