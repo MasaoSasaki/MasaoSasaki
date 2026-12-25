@@ -12,6 +12,11 @@ Claude Code, Laravel, AWS
 
 - [ccmemgraph](https://github.com/MasaoSasaki/ccmemgraph) - X-ray for Claude Code's auto memory: every project, what gets loaded, what's gone stale.
 
+## Apps
+
+- テニス乱数表・ダブルス組み合わせ - Match Maker ([App Store](https://apps.apple.com/jp/app/id6443987111) / [Google Play](https://play.google.com/store/apps/details?id=com.match_maker.app))
+- 認知シャッフル睡眠 - Cognitive Shuffle ([App Store](https://apps.apple.com/jp/app/id6483436496) / [Google Play](https://play.google.com/store/apps/details?id=com.soli_s.cognitive_shuffle))
+
 ## Generative AI
 
 - Claude Code / CodeRabbit / OpenAI Codex / ChatGPT / GitHub Copilot
